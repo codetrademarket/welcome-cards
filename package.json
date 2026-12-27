@@ -1,0 +1,11 @@
+{
+  "name": "welcome-cards",
+  "version": "1.0.0",
+  "description": "Draws a welcome picture for new members of a Discord server",
+  "type": "module",
+  "main": "welcome-card.mjs",
+  "scripts": { "try": "node try.mjs", "start": "node --env-file=.env bot.mjs", "test": "node --test" },
+  "engines": { "node": ">=20.6" },
+  "license": "MIT",
+  "dependencies": { "@napi-rs/canvas": "^0.1.80", "discord.js": "^14.16.0" }
+}
